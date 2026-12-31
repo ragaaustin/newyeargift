@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>For Maha, 2027</title>
-<meta name="claude:search" content="A New Year 2027 fireworks greeting for Maha from @gaanggers. Tap to reveal wishes and a letter in a retro pixel night city.">
+<title>Happy New Year, Koko</title>
+<meta name="claude:search" content="A New Year 2027 fireworks greeting for Koko Ian from Anston. Tap to reveal wishes and a letter in a retro pixel night city.">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Fredoka:wght@400;600&family=VT323&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark}
@@ -37,8 +37,8 @@ const $=s=>document.querySelector(s),c=$('#c'),x=c.getContext('2d'),ui=$('#ui');
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const T={
 retro:{name:'NewYear.exe',sky:['#000022','#12006b'],col:['#0ff','#f0f','#ff0','#0f0'],btn:'🎆 fireworks.lnk',open:'💌 You’ve got mail'}};
-const wishes=['May 2027 be gentler with you, Maha.','May all your hard work finally bloom.','May you laugh until your stomach hurts.','May what you’ve been waiting for find its way to you.','May you always have somewhere that feels like home.'];
-const letter=['Dear Maha,','You made it to the end of 2026. Not every day was easy, but you kept going, and that deserves fireworks.','For 2027, I hope you get good news on ordinary days, rest without feeling guilty, and people who are kind to you.','And when the night feels too quiet, remember someone lit up a whole city just to wish you well.','Happy New Year.','From @gaanggers'];
+const wishes=['May 2027 be gentler with you, Koko Ian.','May all your hard work finally bloom.','May you laugh until your stomach hurts.','May what you’ve been waiting for find its way to you.','May you always have somewhere that feels like home.'];
+const letter=['Dear Koko Ian,','You made it to the end of 2026. Not every day was easy, but you kept going, and that deserves fireworks.','For 2027, I hope you get good news on ordinary days, rest without feeling guilty, and people who are kind to you.','And when the night feels too quiet, remember someone lit up a whole city just to wish you well.','Happy New Year.','From Anston'];
 let mode=null,n=0,W,H,px=1,parts=[],rockets=[],pan=0,goal=0,party=0,city=[];
 const fx=document.createElement('canvas'),f=fx.getContext('2d');
 let stars=[],ac,out,noise,muted=false,flash=0;
@@ -87,16 +87,16 @@ function back(){const b=document.createElement('button');b.id='back';b.textConte
 let seen={},timer;
 const win=h=>`<div id="msg" class="win">${h}</div>`;
 function home(){clearTimeout(timer);mode='retro';n=party=goal=pan=0;seen={};ui.className='retro';size();boot(0)}
-function boot(p){view('',win(`Loading 2027...<br>[${'█'.repeat(p)}${'░'.repeat(10-p)}]<br>${['Packing up 2026','Charging fireworks','Looking for Maha'][p/4|0]}`),[]);timer=setTimeout(()=>p<10?boot(p+1):hello(),90)}
-function hello(){view('',win('A file from @gaanggers was made for one person only.<br><br>Are you Maha?'),[['Yes, that’s me',desk],['Also yes',desk]])}
-function desk(){party=0;const ready=seen.a&&seen.b;view('<h1>Maha’s desktop</h1>',win(ready?'A new file just appeared: fireworks.lnk':'Open these files first.'),[['🗑️ 2026.zip',()=>note('a','Emptying the bin: tired days, overthinking, and that one thing that still stings.<br><br>You don’t need to carry them into 2027.')],['📄 readme.txt',()=>note('b','Before the wishes, sit for a second.<br><br>You did a whole year. That counts, even the messy parts.')],...(ready?[['🎆 fireworks.lnk',()=>{n=0;show('Five wishes are waiting over the city.')}]]:[])])}
+function boot(p){view('',win(`Loading 2027...<br>[${'█'.repeat(p)}${'░'.repeat(10-p)}]<br>${['Packing up 2026','Charging fireworks','Looking for Koko Ian'][p/4|0]}`),[]);timer=setTimeout(()=>p<10?boot(p+1):hello(),90)}
+function hello(){view('',win('A file from Anston was made for one person only.<br><br>Are you Koko Ian?'),[['Yes, that’s me',desk],['Also yes',desk]])}
+function desk(){party=0;const ready=seen.a&&seen.b;view('<h1>Koko Ian’s desktop</h1>',win(ready?'A new file just appeared: fireworks.lnk':'Open these files first.'),[['🗑️ 2026.zip',()=>note('a','Emptying the bin: tired days, overthinking, and that one thing that still stings.<br><br>You don’t need to carry them into 2027.')],['📄 readme.txt',()=>note('b','Before the wishes, sit for a second.<br><br>You did a whole year. That counts, even the messy parts.')],...(ready?[['🎆 fireworks.lnk',()=>{n=0;show('Five wishes are waiting over the city.')}]]:[])])}
 function note(k,h){seen[k]=1;view('',win(h),[['Close',desk]]);if(k==='a')launch()}
 function show(text){const t=T[mode],done=n>=wishes.length;
 view(`<h1>${t.name}</h1>`,`<p id="msg" class="${mode==='retro'?'win':''}" aria-live="polite">${text}</p>`,[done?[t.open,read]:[t.btn,()=>{launch(W/2,H*.22);if(mode==='cine')goal+=W*.5;if(mode==='game')launch();show(wishes[n++])}]]);back()}
 function read(){view('',`<article id="paper">${letter.map(p=>`<p>${p}</p>`).join('')}</article>`,[['Desktop',desk],['Start the finale',finale]]);ui.classList.add('letter');fit()}
 function fit(){const p=$('#paper');if(!p)return;let z=20;p.style.fontSize=z+'px';while(ui.scrollHeight>ui.clientHeight&&z>13)p.style.fontSize=(--z)+'px'}
 document.fonts&&document.fonts.ready.then(fit);
-function finale(){party=1;for(let i=0;i<6;i++)setTimeout(()=>launch(),i*120);view('<h1>Happy 2027, Maha</h1>','<p id="msg">With love and loud skies, from @gaanggers</p>',[['Read the letter again',read],['Restart NewYear.exe',home]])}
+function finale(){party=1;for(let i=0;i<6;i++)setTimeout(()=>launch(),i*120);view('<h1>Happy 2027, Koko Ian</h1>','<p id="msg">With love and loud skies, from Anston</p>',[['Read the letter again',read],['Restart NewYear.exe',home]])}
 addEventListener('resize',()=>{if((innerWidth*.5|0)!==W||Math.abs((innerHeight*.5|0)-H)>60)size();else{c.style.height='100%'}key='';fit()});
 ui.addEventListener('pointerdown',e=>{if(!e.target.closest('button,#paper'))launch(e.clientX*px,e.clientY*px)});
 ui.style.pointerEvents='auto';
